@@ -122,9 +122,5 @@ nemo/config.py      Configuração e chave local
 nemo/history.py     Persistência do histórico
 nemo/ui.py          Interface Rich
 install.sh          Instalador Termux
- tests/             Testes automatizados locais
+tests/              Testes automatizados locais
 ```
-
-## Licença
-
-Consulte o arquivo `LICENSE` do repositório.
